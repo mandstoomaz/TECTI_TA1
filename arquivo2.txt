@@ -1,0 +1,10 @@
+
+-------------------------------------------------------
+
+	Arquivo 2
+		
+		Segundo arquivo de texto criado
+		na branch "novaBranch" do
+		Repositório.
+
+-------------------------------------------------------
